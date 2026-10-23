@@ -5,6 +5,8 @@ from config import INPUT_DIR
 from processing.image_loader import load_image
 
 
+import utils.transport
+import utils.session
 def main():
 
     # 1. Recibir la ruta de la imagen
